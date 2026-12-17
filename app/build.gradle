@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.larry.musicplayer'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.larry.musicplayer"
+        minSdk 26
+        targetSdk 35
+        versionCode 8
+        versionName "2.2"
+    }
+
+    // Release signing is intentionally left out of the repo.
+    // Add your own signingConfigs block (keystore + passwords) to build a signed release.
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+}
